@@ -1,0 +1,5 @@
+server/getNFTs.js
+server/new_metadata
+purpleSquare.pem
+server/.env
+app/.env

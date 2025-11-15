@@ -1,0 +1,558 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html {
+  scroll-behavior: smooth;
+}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+  /* @apply bg-primary; */
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+  scrollbar-gutter: stable;
+}
+
+button{
+  font-family: "Poppins", sans-serif;
+
+}
+.tooltip-text{
+  font-family: "Poppins", sans-serif;
+}
+
+.loader {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: inline-block;
+  border-top: 6px solid white;
+  border-right: 6px solid transparent;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+
+[data-rk] .ju367v9c {
+  background: transparent !important;
+}
+
+[data-rk] .ju367vec {
+  box-shadow: none !important;
+}
+
+/* .recharts-wrapper{
+  margin-left: -17px !important;
+} */
+
+.recharts-responsive-container {
+  height: 54px !important;
+}
+
+.n1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.n2 {
+  display: flex;
+  align-items: center;
+}
+
+.borderofcolor {
+  /* border-radius: 8px !important; */
+  display: flex;
+  border-left: 1px solid #627eea;
+  border-right: 1px solid #627eea;
+  background: rgba(98, 126, 234, 0.08);
+  box-shadow: 4px 8px 48px 0px rgba(98, 126, 234, 0.24);
+  opacity: 70%;
+}
+.borderofcolor1 {
+  /* border-radius: 8px !important; */
+  border: 1px solid #627eea;
+  border-radius: 0.75rem 0.75rem 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: none;
+  background: rgba(98, 126, 234, 0.08);
+  box-shadow: 4px 8px 48px 0px rgba(98, 126, 234, 0.24);
+}
+.borderofcolor12 {
+  /* border-radius: 8px !important; */
+  border: 1px solid #627eea;
+  border-radius: 0 0 0.75rem 0.75rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top: none;
+  background: rgba(98, 126, 234, 0.08);
+  box-shadow: 4px 8px 48px 0px rgba(98, 126, 234, 0.24);
+}
+.borderofcolor2 {
+  border-radius: 8px !important;
+  border: 1px solid #627eea;
+  border-top: none;
+  background: rgba(98, 126, 234, 0.08);
+  box-shadow: 4px 8px 48px 0px rgba(98, 126, 234, 0.24);
+}
+
+.box {
+  background: #fff;
+  box-shadow: 0px 0px 48px 0px rgba(0, 0, 0, 0.08);
+}
+
+.aaa {
+  align-items: baseline !important;
+}
+.bgimage {
+  background-image: url("../public/non Holder.svg");
+  background-size: cover; /* Optional: set the size of the background image */
+  background-repeat: no-repeat; /* Optional: prevent the background image from repeating */
+}
+
+.react-switch-bg {
+  border-radius: 34px !important;
+  border: 1px solid rgba(98, 126, 234, 0.5) !important;
+  background: rgba(98, 126, 234, 0.33) !important;
+  width: 110px !important;
+}
+
+.react-switch-handle {
+  background-color: transparent !important;
+}
+
+.h1 {
+  @apply text-[#02071A] font-semibold text-lg leading-6 font-poppins;
+}
+
+.h2 {
+  @apply text-[#02071A] text-opacity-90 font-medium text-lg font-poppins;
+}
+
+.p {
+  @apply text-[#02071A] text-opacity-70 font-normal text-base font-poppins;
+}
+
+/* animation */
+
+
+
+.context {
+  width: 100%;
+  position: absolute;
+  top: 50vh;
+}
+
+.context h1 {
+  text-align: center;
+  color: #fff;
+  font-size: 50px;
+}
+
+.area {
+  background: #627eea;
+  background: -webkit-linear-gradient(to left, #627eea, #627eea);
+  /* width: 100%;
+    height:100vh; */
+    /* position: absolute; */
+}
+
+
+
+.circles li {
+  position: absolute;
+  display: block;
+  list-style: none;
+  width: 80px;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.2);
+  animation: animate 8s linear infinite;
+  left: -200px;
+}
+
+.circles li:nth-child(1) {
+  left: -250px;
+  top: 120px;
+  width: 180px;
+  height: 180px;
+  animation: animate 7s linear infinite;
+  /* background-color: red; */
+}
+
+.circles li:nth-child(2) {
+  left: -250px;
+  top: 190px;
+  width: 120px;
+  height: 120px;
+  animation: animate 3s linear infinite;
+}
+.circles li:nth-child(3) {
+  left: -250px;
+  top: 220px;
+  width: 100px;
+  height: 100px;
+  animation: animate 5s linear infinite;
+}
+.circles li:nth-child(4) {
+  left: -100px;
+  top: 250px;
+  width: 130px;
+  height: 130px;
+  animation: animate 3s linear infinite;
+}
+.circles li:nth-child(6) {
+  left: -100px;
+  top: 350px;
+  width: 130px;
+  height: 130px;
+  animation: animate 3s linear infinite;
+}
+.circles li:nth-child(7) {
+  left: -100px;
+  top: 250px;
+  width: 130px;
+  height: 130px;
+  animation: animate 4s linear infinite;
+}
+.circles li:nth-child(8) {
+  left: -100px;
+  top: 330px;
+  width: 130px;
+  height: 130px;
+  animation: animate 8s linear infinite;
+}
+.circles li:nth-child(9) {
+  left: -100px;
+  top: 370px;
+  width: 130px;
+  height: 130px;
+  animation: animate 7s linear infinite;
+}
+.circles li:nth-child(10) {
+  left: -100px;
+  top: 170px;
+  width: 30px;
+  height: 30px;
+  animation: animate 5s linear infinite;
+}
+.circles li:nth-child(11) {
+  left: -100px;
+  top: 270px;
+  width: 30px;
+  height: 30px;
+  animation: animate 3s linear infinite;
+}
+.circles li:nth-child(12) {
+  left: -100px;
+  top: 380px;
+  width: 50px;
+  height: 50px;
+  animation: animate 6s linear infinite;
+}
+.circles li:nth-child(13) {
+  left: -100px;
+  top: 180px;
+  width: 90px;
+  height: 90px;
+  animation: animate 9s linear infinite;
+}
+.circles li:nth-child(14) {
+  left: -100px;
+  top: 380px;
+  width: 50px;
+  height: 50px;
+  animation: animate 5s linear infinite;
+}
+
+.circles li:nth-child(15) {
+  left: -100px;
+  top: 180px;
+  width: 90px;
+  height: 90px;
+  animation: animate 4s linear infinite;
+}
+
+.circles li:nth-child(16) {
+  left: -100px;
+  top: 480px;
+  width: 90px;
+  height: 90px;
+  animation: animate 7s linear infinite;
+}
+.circles li:nth-child(17) {
+  left: -100px;
+  top: 680px;
+  width: 50px;
+  height: 50px;
+  animation: animate 5s linear infinite;
+}
+.circles li:nth-child(18) {
+  left: -100px;
+  top: 680px;
+  width: 90px;
+  height: 90px;
+  animation: animate 4s linear infinite;
+}
+.circles li:nth-child(19) {
+  left: -100px;
+  top: 670px;
+  width: 90px;
+  height: 90px;
+  animation: animate 7s linear infinite;
+}
+.circles li:nth-child(20) {
+  left: -100px;
+  top: 670px;
+  width: 60px;
+  height: 60px;
+  animation: animate 3s linear infinite;
+}
+.circles li:nth-child(20) {
+  left: -100px;
+  top: 630px;
+  width: 60px;
+  height: 60px;
+  animation: animate 5s linear infinite;
+}
+
+
+
+
+
+
+
+
+@keyframes animate {
+  0% {
+    transform: translateX(0) rotate(0deg);
+    opacity: 0.2;
+    border-radius: 0;
+  }
+
+  50% {
+    opacity: 0.7;
+  }
+
+  100% {
+    transform: translateX(1800px) rotate(720deg);
+    opacity: 0;
+    border-radius: 50%;
+  }
+}
+
+/* animation */
+
+@media screen and (min-width: 999px) and (max-width: 1220px) {
+  /* Apply background color red */
+  .leftmenu {
+    width: 31% !important;
+  }
+}
+
+@media screen and (max-width: 998px) {
+  /* Apply background color red */
+  .maindiv {
+    display: flex;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+  }
+  .postionAdjust {
+    position: static !important;
+  }
+  .leftmenu {
+    width: 100% !important;
+    display: flex;
+    justify-content: center !important;
+    align-items: center !important;
+  }
+}
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+
+button {
+  @apply active:scale-90 transition-all duration-150 ease-in-out;
+}
+.custom-scroll::-webkit-scrollbar {
+  @apply w-2;
+} 
+.custom-scroll::-webkit-scrollbar-track{
+  @apply w-2 rounded-full bg-[#02071A] bg-opacity-10;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-primary bg-opacity-60;
+}
+
+.custom-scroll::-webkit-scrollbar-corner {
+  @apply bg-[#02071A] bg-opacity-10
+}
+
+.backface-visible {
+  backface-visibility: visible;
+}
+
+.hide-scrollbar {
+ 
+  overflow-y: scroll;
+
+
+  overflow-x: hidden;
+}
+
+/* Style to hide the scrollbar for WebKit-based browsers (e.g., Chrome) */
+.hide-scrollbar::-webkit-scrollbar {
+  width: 0.5em; 
+}
+
+.hide-scrollbar::-webkit-scrollbar-thumb {
+  background-color: transparent; /* Make the scrollbar thumb transparent */
+}
+
+input[type="date"]::-webkit-inner-spin-button,
+input[type="date"]::-webkit-calendar-picker-indicator {
+  
+  
+  -webkit-appearance: none;
+  margin: 0;
+  background-color: #fff;
+  padding: 2px;
+}
+.tab {
+  transition: background-color 0.5s, color 0.5s;
+}
+.slide-indicator {
+  height: 100%;
+  width: 50%;
+  position: absolute;
+  top: 0;
+  transition: width 0.3s ease;
+}
+
+.slide-indicator.left {
+  left: 0;
+}
+
+.slide-indicator.right {
+  right: 0;
+}
+
+
+
+
+:root {
+	--primary-color: #185ee0;
+	--secondary-color: #e6eef9;
+}
+
+*,
+*:after,
+*:before {
+	box-sizing: border-box;
+}
+
+body {
+	font-family: "Inter", sans-serif;
+	background-color: rgba(#e6eef9, 0.5);
+}
+.container {
+	position: absolute;
+	left: 0;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.tabs {
+	display: flex;
+	position: relative;
+	background-color: #fff;
+	box-shadow: 0 0 1px 0 rgba(#185ee0, 0.15), 0 6px 12px 0 rgba(#185ee0, 0.15);
+	padding: 4px;
+	border-radius: 99px; 
+	* {
+		z-index: 2;
+	}
+}
+
+input[type="radio"] {
+	display: none;
+}
+
+.tab {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 42px;
+	width: 136px;
+	font-size: 20px;
+	border-radius: 99px; 
+	cursor: pointer;
+	transition: color 0.15s ease-in;
+}
+
+
+
+input[type="radio"] {
+	&:checked {
+		& + label {
+			color: white;
+			& > .notification {
+				background-color: var(--primary-color);
+				color: #fff;
+			}
+		}
+	}
+}
+
+input[id="radio-1"] {
+	&:checked {
+		& ~ .glider {
+			transform: translateX(0);
+		}
+	}
+}
+
+input[id="radio-2"] {
+	&:checked {
+		& ~ .glider {
+			transform: translateX(100%);
+		}
+	}
+}
+
+input[id="radio-3"] {
+	&:checked {
+		& ~ .glider {
+			transform: translateX(200%);
+		}
+	}
+}
+
+.glider {
+	position: absolute;
+	display: flex;
+	height: 42px;
+	width: 136px;
+	background-color: #627EEA;
+	z-index: 1;
+	border-radius: 99px; 
+	transition: 0.25s ease-out;
+  
+}
+
+@media (max-width: 700px) {
+	.tabs {
+		transform: scale(0.6);
+	}
+}
